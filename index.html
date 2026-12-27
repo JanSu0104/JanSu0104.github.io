@@ -25,25 +25,322 @@ section{margin:0 0 22px;padding:30px;border:1px solid rgba(255,255,255,.88);bord
 @media(max-width:390px){.navlinks a:first-child{display:inline}.navlinks{gap:8px}.hero-card{padding:17px 18px}.hero-card h1{font-size:42px}.hero-card .intro{font-size:14px}.navlinks a{font-size:12px}}
 @media(orientation:landscape) and (max-height:500px){.hero{min-height:440px;align-items:flex-start}.wallpaper{background-position:center 47%}}
 @media(prefers-reduced-transparency:reduce){.hero-card,section,header,footer{background:#fff;backdrop-filter:none}}
+
+/* Locale switcher: native choices; wrap navigation and longer translations. */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.language-switch{display:flex;align-items:center;flex:0 0 auto}
+.language-switch select{font:inherit;font-size:14px;color:var(--ink);background:#fff;border:1px solid #c7d4e0;border-radius:8px;padding:8px 10px;min-height:42px;max-width:140px;cursor:pointer}
+.language-switch select:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.navlinks{margin-left:auto;align-items:center;min-width:0;flex-wrap:wrap;gap:12px 20px}
+.navlinks a{white-space:normal}.hero-card,.about>div,.card,.project{min-width:0;overflow-wrap:anywhere}
+html:lang(de) .hero-card .subtitle,html:lang(ru) .hero-card .subtitle{letter-spacing:-.02em}
+.project-meta{overflow-wrap:anywhere}.section-head{align-items:baseline}.section-head .num{flex-shrink:0}h2,h3{overflow-wrap:anywhere}
+@media(max-width:760px){
+ nav{display:grid;grid-template-columns:1fr auto;padding-top:10px!important;padding-bottom:8px!important;gap:4px 12px;align-items:center}
+ .brand{grid-column:1;grid-row:1}.language-switch{grid-column:2;grid-row:1;justify-self:end}.language-switch select{font-size:13px;min-height:44px}
+ .navlinks{grid-column:1/-1;grid-row:2;justify-content:flex-start;margin-left:0;gap:2px 16px;flex-wrap:wrap}.navlinks a{min-height:35px;display:flex;align-items:center;white-space:normal}
+ .hero{min-height:calc(100svh - 100px)}
+}
+@media(max-width:360px){.navlinks{gap:2px 11px}.navlinks a{font-size:12px}}
 </style>
 <link rel="stylesheet" href="assets/wallpaper-desktop.css" media="(min-width: 1100px)">
 <link rel="stylesheet" href="assets/wallpaper-tablet.css" media="(min-width: 601px) and (max-width: 1099px), (max-width: 600px) and (orientation: landscape)">
 <link rel="stylesheet" href="assets/wallpaper-mobile.css" media="(max-width: 600px) and (orientation: portrait)">
 </head>
 <body><div class="wallpaper" aria-hidden="true"></div>
-<header><nav class="wrap" aria-label="主导航"><a class="brand" href="#top">Jan<span class="dot">_</span>Su<span class="dot">.</span></a><div class="navlinks"><a href="#about">关于我</a><a href="#projects">项目</a><a href="https://github.com/JanSu0104" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></nav></header>
+<header><nav class="wrap" aria-label="主导航"><a class="brand" href="#top">Jan<span class="dot">_</span>Su<span class="dot">.</span></a><div class="navlinks"><a href="#about" data-i18n="navAbout">关于我</a><a href="#projects" data-i18n="navProjects">项目</a><a href="https://github.com/JanSu0104" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div><label class="language-switch"><span class="sr-only" data-i18n="languageLabel">选择语言</span><select id="language" aria-label="选择语言" title="选择语言"><option value="zh-CN" lang="zh-CN">简体中文</option><option value="ja" lang="ja">日本語</option><option value="en" lang="en">English</option><option value="de" lang="de">Deutsch</option><option value="ru" lang="ru">Русский</option></select></label></nav></header>
 <main id="top" class="wrap">
-<div class="hero"><div class="hero-card"><div class="label">Personal homepage</div><h1>Jan<span>_</span>Su</h1><p class="subtitle">Jan_Su的个人主页</p><p class="intro">你好，我是 Jan_Su，一名人工智能方向的学生。这里记录我的技术探索、个人项目与日常兴趣。</p><div class="actions"><a class="btn primary" href="#projects">查看我的项目 <span aria-hidden="true">↓</span></a><a class="btn" href="https://github.com/JanSu0104" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div>
+<div class="hero"><div class="hero-card"><div class="label" data-i18n="heroLabel">个人主页</div><h1>Jan<span>_</span>Su</h1><p class="subtitle" data-i18n="siteTitle">Jan_Su的个人主页</p><p class="intro" data-i18n="intro">你好，我是 Jan_Su，一名人工智能方向的学生。这里记录我的技术探索、个人项目与日常兴趣。</p><div class="actions"><a class="btn primary" href="#projects"><span data-i18n="seeProjects">查看我的项目</span><span aria-hidden="true">↓</span></a><a class="btn" href="https://github.com/JanSu0104" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div>
 </div>
-<section id="about"><div class="section-head"><span class="num">01 /</span><h2>关于我</h2></div><div class="about"><div><h3>个人简介</h3><p>我是一名人工智能方向的学生，喜欢动手探索软件与硬件，从编写程序、搭建应用到研究计算机架构和芯片设计。对新技术保持好奇，也希望把学到的知识变成真正有用的项目。</p></div><div class="quote"><h3>感情状态</h3><p>目前单身，向往真诚、纯粹的感情。</p><p class="motto">保持好奇，持续学习，认真做好每一个项目。</p></div></div><h3 class="subheading">兴趣爱好</h3><div class="grid hobbies"><article class="card"><div class="icon">ア</div><h3>动漫与日本文化</h3><p>喜欢日本动漫与故事里的世界，最近也在学习日语，想用新的语言认识更多朋友。</p></article><article class="card"><div class="icon">EN</div><h3>语言与阅读</h3><p>学习英语和日语，阅读科技相关书籍，不断拓展自己的视野。</p></article><article class="card"><div class="icon">▶</div><h3>游戏与创作</h3><p>喜欢自由度高的开放世界游戏，也尝试设计互动叙事和制作自己的游戏作品。</p></article></div></section>
-<section id="explore"><div class="section-head"><span class="num">02 /</span><h2>探索方向</h2></div><div class="grid"><article class="card"><div class="icon">AI</div><h3>人工智能</h3><p>学习模型、数据与智能应用，探索 AI 在实际问题中的可能性。</p></article><article class="card"><div class="icon">&lt;/&gt;</div><h3>软件开发</h3><p>从想法出发，尝试设计、构建和完善实用的软件项目。</p></article><article class="card"><div class="icon">CPU</div><h3>计算机硬件</h3><p>研究计算机架构、Linux 与硬件系统，理解计算背后的原理。</p></article></div></section>
-<section id="projects"><div class="section-head"><span class="num">03 /</span><h2>我的项目</h2></div><div class="projects-grid">
-<article class="project"><div class="project-meta">01 / AI · REINFORCEMENT LEARNING</div><h3>MiniGo Lab · 围棋自我对弈实验室</h3><p>19×19 围棋强化学习教学实验，支持多路实时自我对弈、与 AI 对弈、SGF 棋谱回放及训练前后的棋力对比。</p><div class="tags"><span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">MPS</span></div><div class="project-links"><a href="https://github.com/JanSu0104/MiniGo-Lab" target="_blank" rel="noopener noreferrer">查看项目 ↗</a></div></article>
-<article class="project"><div class="project-meta">02 / GAME · INTERACTIVE NARRATIVE</div><h3>小白：流浪猫生存物语</h3><p>像素风分支叙事游戏，从一只流浪猫的视角探索陌生城市。支持多种结局、存读档及中英文设置。</p><div class="tags"><span class="tag">Godot 4.4</span><span class="tag">GDScript</span><span class="tag">Web</span></div><div class="project-links"><a href="https://github.com/JanSu0104/-Paws_of_Little_White" target="_blank" rel="noopener noreferrer">查看项目 ↗</a><a href="https://jansu0104-paws-of-little-white.ms.show" target="_blank" rel="noopener noreferrer">在线试玩 ↗</a></div></article>
-<article class="project"><div class="project-meta">03 / AI · INTEGRATION</div><h3>QQ AI 机器人部署教程</h3><p>记录 DeepSeek Harness、AstrBot 与 NapCat 的集成部署过程，包含环境准备、连接验证与常见问题整理。</p><div class="tags"><span class="tag">DeepSeek Harness</span><span class="tag">AstrBot</span><span class="tag">NapCat</span></div><div class="project-links"><a href="https://github.com/JanSu0104/deepseek-harness_AstrBot_NapCat_QQ-agent" target="_blank" rel="noopener noreferrer">查看教程 ↗</a></div></article>
-<article class="project"><div class="project-meta">04 / LLM · PLUGIN</div><h3>Cosmogram · 传统文化解读助手</h3><p>面向 DeepSeek Harness 的结构化解读插件，包含资料预检、缺失信息提示和输出审核，用于传统文化与娱乐性探索。</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">LLM</span><span class="tag">Plugin</span></div><div class="project-links"><a href="https://github.com/JanSu0104/dsh-cosmogram" target="_blank" rel="noopener noreferrer">查看项目 ↗</a></div></article>
+<section id="about"><div class="section-head"><span class="num">01 /</span><h2 data-i18n="navAbout">关于我</h2></div><div class="about"><div><h3 data-i18n="bioHeading">个人简介</h3><p data-i18n="bio">我是一名人工智能方向的学生，喜欢动手探索软件与硬件，从编写程序、搭建应用到研究计算机架构和芯片设计。对新技术保持好奇，也希望把学到的知识变成真正有用的项目。</p></div><div class="quote"><h3 data-i18n="relationshipHeading">感情状态</h3><p data-i18n="relationship">目前单身，向往真诚、纯粹的感情。</p><p class="motto" data-i18n="motto">保持好奇，持续学习，认真做好每一个项目。</p></div></div><h3 class="subheading" data-i18n="hobbiesHeading">兴趣爱好</h3><div class="grid hobbies"><article class="card"><div class="icon">ア</div><h3 data-i18n="animeHeading">动漫与日本文化</h3><p data-i18n="anime">喜欢日本动漫与故事里的世界，最近也在学习日语，想用新的语言认识更多朋友。</p></article><article class="card"><div class="icon">EN</div><h3 data-i18n="languageHeading">语言与阅读</h3><p data-i18n="language">学习英语和日语，阅读科技相关书籍，不断拓展自己的视野。</p></article><article class="card"><div class="icon">▶</div><h3 data-i18n="gameHeading">游戏与创作</h3><p data-i18n="game">喜欢自由度高的开放世界游戏，也尝试设计互动叙事和制作自己的游戏作品。</p></article></div></section>
+<section id="explore"><div class="section-head"><span class="num">02 /</span><h2 data-i18n="explore">探索方向</h2></div><div class="grid"><article class="card"><div class="icon">AI</div><h3 data-i18n="aiHeading">人工智能</h3><p data-i18n="ai">学习模型、数据与智能应用，探索 AI 在实际问题中的可能性。</p></article><article class="card"><div class="icon">&lt;/&gt;</div><h3 data-i18n="softwareHeading">软件开发</h3><p data-i18n="software">从想法出发，尝试设计、构建和完善实用的软件项目。</p></article><article class="card"><div class="icon">CPU</div><h3 data-i18n="hardwareHeading">计算机硬件</h3><p data-i18n="hardware">研究计算机架构、Linux 与硬件系统，理解计算背后的原理。</p></article></div></section>
+<section id="projects"><div class="section-head"><span class="num">03 /</span><h2 data-i18n="projectsHeading">我的项目</h2></div><div class="projects-grid">
+<article class="project"><div class="project-meta" data-i18n="meta1">01 / AI · 强化学习</div><h3 data-i18n="title1">MiniGo Lab · 围棋自我对弈实验室</h3><p data-i18n="desc1">19×19 围棋强化学习教学实验，支持多路实时自我对弈、与 AI 对弈、SGF 棋谱回放及训练前后的棋力对比。</p><div class="tags"><span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">MPS</span></div><div class="project-links"><a href="https://github.com/JanSu0104/MiniGo-Lab" target="_blank" rel="noopener noreferrer" data-i18n="viewProject">查看项目 ↗</a></div></article>
+<article class="project"><div class="project-meta" data-i18n="meta2">02 / 游戏 · 互动叙事</div><h3 data-i18n="title2">小白：流浪猫生存物语</h3><p data-i18n="desc2">像素风分支叙事游戏，从一只流浪猫的视角探索陌生城市。支持多种结局、存读档及中英文设置。</p><div class="tags"><span class="tag">Godot 4.4</span><span class="tag">GDScript</span><span class="tag">Web</span></div><div class="project-links"><a href="https://github.com/JanSu0104/-Paws_of_Little_White" target="_blank" rel="noopener noreferrer" data-i18n="viewProject">查看项目 ↗</a><a href="https://jansu0104-paws-of-little-white.ms.show" target="_blank" rel="noopener noreferrer" data-i18n="playOnline">在线试玩 ↗</a></div></article>
+<article class="project"><div class="project-meta" data-i18n="meta3">03 / AI · 系统集成</div><h3 data-i18n="title3">QQ AI 机器人部署教程</h3><p data-i18n="desc3">记录 DeepSeek Harness、AstrBot 与 NapCat 的集成部署过程，包含环境准备、连接验证与常见问题整理。</p><div class="tags"><span class="tag">DeepSeek Harness</span><span class="tag">AstrBot</span><span class="tag">NapCat</span></div><div class="project-links"><a href="https://github.com/JanSu0104/deepseek-harness_AstrBot_NapCat_QQ-agent" target="_blank" rel="noopener noreferrer" data-i18n="tutorial">查看教程 ↗</a></div></article>
+<article class="project"><div class="project-meta" data-i18n="meta4">04 / 大语言模型 · 插件</div><h3 data-i18n="title4">Cosmogram · 传统文化解读助手</h3><p data-i18n="desc4">面向 DeepSeek Harness 的结构化解读插件，包含资料预检、缺失信息提示和输出审核，用于传统文化与娱乐性探索。</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">LLM</span><span class="tag" data-i18n="plugin">插件</span></div><div class="project-links"><a href="https://github.com/JanSu0104/dsh-cosmogram" target="_blank" rel="noopener noreferrer" data-i18n="viewProject">查看项目 ↗</a></div></article>
 </div></section>
 
-<footer><span>© <span id="year">2026</span> Jan_Su · Personal Homepage</span><a href="https://github.com/JanSu0104" target="_blank" rel="noopener noreferrer">GitHub · JanSu0104 ↗</a></footer>
-</main><script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+<footer><span>© <span id="year">2026</span> Jan_Su · <span data-i18n="footer">个人主页</span></span><a href="https://github.com/JanSu0104" target="_blank" rel="noopener noreferrer">GitHub · JanSu0104 ↗</a></footer>
+</main><script>
+(() => {
+  "use strict";
+  const translations = {
+  "zh-CN": {
+    "navAbout": "关于我",
+    "navProjects": "项目",
+    "heroLabel": "个人主页",
+    "siteTitle": "Jan_Su的个人主页",
+    "intro": "你好，我是 Jan_Su，一名人工智能方向的学生。这里记录我的技术探索、个人项目与日常兴趣。",
+    "seeProjects": "查看我的项目",
+    "bioHeading": "个人简介",
+    "bio": "我是一名人工智能方向的学生，喜欢动手探索软件与硬件，从编写程序、搭建应用到研究计算机架构和芯片设计。对新技术保持好奇，也希望把学到的知识变成真正有用的项目。",
+    "relationshipHeading": "感情状态",
+    "relationship": "目前单身，向往真诚、纯粹的感情。",
+    "motto": "保持好奇，持续学习，认真做好每一个项目。",
+    "hobbiesHeading": "兴趣爱好",
+    "animeHeading": "动漫与日本文化",
+    "anime": "喜欢日本动漫与故事里的世界，最近也在学习日语，想用新的语言认识更多朋友。",
+    "languageHeading": "语言与阅读",
+    "language": "学习英语和日语，阅读科技相关书籍，不断拓展自己的视野。",
+    "gameHeading": "游戏与创作",
+    "game": "喜欢自由度高的开放世界游戏，也尝试设计互动叙事和制作自己的游戏作品。",
+    "explore": "探索方向",
+    "aiHeading": "人工智能",
+    "ai": "学习模型、数据与智能应用，探索 AI 在实际问题中的可能性。",
+    "softwareHeading": "软件开发",
+    "software": "从想法出发，尝试设计、构建和完善实用的软件项目。",
+    "hardwareHeading": "计算机硬件",
+    "hardware": "研究计算机架构、Linux 与硬件系统，理解计算背后的原理。",
+    "projectsHeading": "我的项目",
+    "meta1": "01 / AI · 强化学习",
+    "title1": "MiniGo Lab · 围棋自我对弈实验室",
+    "desc1": "19×19 围棋强化学习教学实验，支持多路实时自我对弈、与 AI 对弈、SGF 棋谱回放及训练前后的棋力对比。",
+    "meta2": "02 / 游戏 · 互动叙事",
+    "title2": "小白：流浪猫生存物语",
+    "desc2": "像素风分支叙事游戏，从一只流浪猫的视角探索陌生城市。支持多种结局、存读档及中英文设置。",
+    "meta3": "03 / AI · 系统集成",
+    "title3": "QQ AI 机器人部署教程",
+    "desc3": "记录 DeepSeek Harness、AstrBot 与 NapCat 的集成部署过程，包含环境准备、连接验证与常见问题整理。",
+    "meta4": "04 / 大语言模型 · 插件",
+    "title4": "Cosmogram · 传统文化解读助手",
+    "desc4": "面向 DeepSeek Harness 的结构化解读插件，包含资料预检、缺失信息提示和输出审核，用于传统文化与娱乐性探索。",
+    "viewProject": "查看项目 ↗",
+    "playOnline": "在线试玩 ↗",
+    "tutorial": "查看教程 ↗",
+    "footer": "个人主页",
+    "plugin": "插件",
+    "navigation": "主导航",
+    "languageLabel": "选择语言",
+    "description": "Jan_Su 的个人主页，记录人工智能、软件与硬件探索。"
+  },
+  "ja": {
+    "navAbout": "私について",
+    "navProjects": "プロジェクト",
+    "heroLabel": "個人ホームページ",
+    "siteTitle": "Jan_Su の個人ホームページ",
+    "intro": "こんにちは、Jan_Suです。人工知能を学ぶ学生です。このサイトでは、技術への探求、個人プロジェクト、日々の趣味を紹介します。",
+    "seeProjects": "プロジェクトを見る",
+    "bioHeading": "自己紹介",
+    "bio": "人工知能を学んでおり、ソフトウェアやハードウェアを自分の手で探求することが好きです。プログラミングやアプリ開発から、コンピュータアーキテクチャやチップ設計まで幅広く関心があります。新しい技術への好奇心を大切にし、学んだ知識を実用的なプロジェクトに生かしたいです。",
+    "relationshipHeading": "恋愛について",
+    "relationship": "現在、恋人はいません。誠実で純粋な恋愛に憧れています。",
+    "motto": "好奇心を持ち続け、学び続け、一つひとつのプロジェクトに真摯に取り組む。",
+    "hobbiesHeading": "趣味・関心",
+    "animeHeading": "アニメ・日本文化",
+    "anime": "日本のアニメや物語の世界が好きです。最近は日本語も勉強していて、新しい言葉を通じてもっと友達を作りたいです。",
+    "languageHeading": "語学・読書",
+    "language": "英語と日本語を学び、科学技術に関する本を読んで、視野を広げています。",
+    "gameHeading": "ゲーム・創作",
+    "game": "自由度の高いオープンワールドゲームが好きで、インタラクティブな物語や自作ゲームの制作にも挑戦しています。",
+    "explore": "探求分野",
+    "aiHeading": "人工知能",
+    "ai": "モデル、データ、知能型アプリケーションを学び、現実の課題における AI の可能性を探っています。",
+    "softwareHeading": "ソフトウェア開発",
+    "software": "アイデアを出発点として、実用的なソフトウェアの設計、開発、改善に挑戦しています。",
+    "hardwareHeading": "コンピュータハードウェア",
+    "hardware": "コンピュータアーキテクチャ、Linux、ハードウェアシステムを学び、計算の仕組みへの理解を深めています。",
+    "projectsHeading": "制作プロジェクト",
+    "meta1": "01 / AI · 強化学習",
+    "title1": "MiniGo Lab · 囲碁の自己対局実験室",
+    "desc1": "19×19 の囲碁で強化学習を学ぶ実験プロジェクト。複数のリアルタイム自己対局、AI との対局、SGF 棋譜の再生、学習前後の棋力比較に対応しています。",
+    "meta2": "02 / ゲーム · インタラクティブな物語",
+    "title2": "小白（シャオバイ）：野良猫の生き残り物語",
+    "desc2": "野良猫の視点で見知らぬ街を探索する、ピクセルアートの分岐型ノベルゲーム。複数の結末、セーブ・ロード、中国語と英語の設定に対応しています。",
+    "meta3": "03 / AI · システム連携",
+    "title3": "QQ AI ボット導入ガイド",
+    "desc3": "DeepSeek Harness、AstrBot、NapCat の連携・導入手順を記録しています。環境構築、接続確認、よくある問題の整理を含みます。",
+    "meta4": "04 / LLM · プラグイン",
+    "title4": "Cosmogram · 伝統文化の解釈アシスタント",
+    "desc4": "DeepSeek Harness 向けの構造化された解釈プラグイン。入力資料の事前確認、不足情報の通知、出力レビューを備え、伝統文化の探求や娯楽に活用できます。",
+    "viewProject": "プロジェクトを見る ↗",
+    "playOnline": "オンラインで遊ぶ ↗",
+    "tutorial": "ガイドを見る ↗",
+    "footer": "個人ホームページ",
+    "plugin": "プラグイン",
+    "navigation": "メインナビゲーション",
+    "languageLabel": "言語を選択",
+    "description": "Jan_Su の個人ホームページ。人工知能、ソフトウェア、ハードウェアの探求を記録します。"
+  },
+  "en": {
+    "navAbout": "About me",
+    "navProjects": "Projects",
+    "heroLabel": "Personal homepage",
+    "siteTitle": "Jan_Su’s Personal Homepage",
+    "intro": "Hi, I’m Jan_Su, a student studying artificial intelligence. This is where I share my technical explorations, personal projects, and everyday interests.",
+    "seeProjects": "View my projects",
+    "bioHeading": "Introduction",
+    "bio": "I study artificial intelligence and enjoy hands-on exploration of software and hardware, from programming and building applications to computer architecture and chip design. I’m curious about new technology and hope to turn what I learn into genuinely useful projects.",
+    "relationshipHeading": "Relationship status",
+    "relationship": "Currently single; I value sincere, genuine love.",
+    "motto": "Stay curious, keep learning, and give every project my best.",
+    "hobbiesHeading": "Interests & hobbies",
+    "animeHeading": "Anime & Japanese culture",
+    "anime": "I love Japanese anime and the worlds it brings to life. I’ve recently started learning Japanese and hope to make new friends through the language.",
+    "languageHeading": "Languages & reading",
+    "language": "I study English and Japanese and read books about technology to broaden my horizons.",
+    "gameHeading": "Games & creative work",
+    "game": "I enjoy open-world games with a high degree of freedom, and I experiment with interactive storytelling and making my own games.",
+    "explore": "Areas of exploration",
+    "aiHeading": "Artificial intelligence",
+    "ai": "Studying models, data, and intelligent applications to explore what AI can do for real-world problems.",
+    "softwareHeading": "Software development",
+    "software": "I turn ideas into useful software by designing, building, and improving projects.",
+    "hardwareHeading": "Computer hardware",
+    "hardware": "Exploring computer architecture, Linux, and hardware systems to understand the principles behind computing.",
+    "projectsHeading": "My projects",
+    "meta1": "01 / AI · Reinforcement learning",
+    "title1": "MiniGo Lab · Go Self-Play Lab",
+    "desc1": "An educational reinforcement-learning experiment for 19×19 Go, with parallel real-time self-play, games against AI, SGF replay, and comparisons of playing strength before and after training.",
+    "meta2": "02 / Game · Interactive narrative",
+    "title2": "Paws of Little White · A Stray Cat’s Survival Story",
+    "desc2": "A pixel-art branching narrative game about exploring an unfamiliar city through a stray cat’s eyes. Features multiple endings, save/load, and Chinese and English language settings.",
+    "meta3": "03 / AI · Integration",
+    "title3": "QQ AI Bot Deployment Guide",
+    "desc3": "Documents the integration and deployment of DeepSeek Harness, AstrBot, and NapCat, including environment setup, connection checks, and common troubleshooting.",
+    "meta4": "04 / LLM · Plugin",
+    "title4": "Cosmogram · Traditional Culture Interpretation Assistant",
+    "desc4": "A structured interpretation plugin for DeepSeek Harness, with input validation, missing-information prompts, and output review for traditional culture and entertainment exploration.",
+    "viewProject": "View project ↗",
+    "playOnline": "Play online ↗",
+    "tutorial": "View guide ↗",
+    "footer": "Personal Homepage",
+    "plugin": "Plugin",
+    "navigation": "Main navigation",
+    "languageLabel": "Choose language",
+    "description": "Jan_Su’s personal homepage, documenting explorations in AI, software, and hardware."
+  },
+  "de": {
+    "navAbout": "Über mich",
+    "navProjects": "Projekte",
+    "heroLabel": "Persönliche Website",
+    "siteTitle": "Jan_Su – Persönliche Website",
+    "intro": "Hallo, ich bin Jan_Su und studiere künstliche Intelligenz. Hier teile ich meine technischen Entdeckungen, persönlichen Projekte und Interessen.",
+    "seeProjects": "Meine Projekte ansehen",
+    "bioHeading": "Kurzprofil",
+    "bio": "Ich studiere künstliche Intelligenz und erkunde Software und Hardware gern praktisch – von Programmierung und Anwendungsentwicklung bis hin zu Rechnerarchitektur und Chipdesign. Ich bin neugierig auf neue Technologien und möchte mein Wissen in wirklich nützliche Projekte umsetzen.",
+    "relationshipHeading": "Beziehungsstatus",
+    "relationship": "Derzeit Single; ich sehne mich nach einer ehrlichen, aufrichtigen Beziehung.",
+    "motto": "Neugierig bleiben, weiterlernen und jedes Projekt sorgfältig umsetzen.",
+    "hobbiesHeading": "Interessen und Hobbys",
+    "animeHeading": "Anime und japanische Kultur",
+    "anime": "Ich liebe japanische Anime und ihre erzählten Welten. Seit Kurzem lerne ich Japanisch und möchte durch die Sprache neue Freundschaften schließen.",
+    "languageHeading": "Sprachen und Lesen",
+    "language": "Ich lerne Englisch und Japanisch und lese Bücher über Technologie, um meinen Horizont zu erweitern.",
+    "gameHeading": "Spiele und kreatives Gestalten",
+    "game": "Ich mag Open-World-Spiele mit viel Freiheit und experimentiere mit interaktiven Geschichten und eigenen Spielen.",
+    "explore": "Technische Interessen",
+    "aiHeading": "Künstliche Intelligenz",
+    "ai": "Ich beschäftige mich mit Modellen, Daten und intelligenten Anwendungen und erforsche den Einsatz von KI bei realen Problemen.",
+    "softwareHeading": "Softwareentwicklung",
+    "software": "Ausgehend von eigenen Ideen entwerfe, entwickle und verbessere ich praktische Softwareprojekte.",
+    "hardwareHeading": "Computerhardware",
+    "hardware": "Ich beschäftige mich mit Rechnerarchitektur, Linux und Hardwaresystemen, um die Grundlagen der Datenverarbeitung zu verstehen.",
+    "projectsHeading": "Meine Projekte",
+    "meta1": "01 / KI · Bestärkendes Lernen",
+    "title1": "MiniGo Lab · Go-Selbstspiellabor",
+    "desc1": "Ein Lernexperiment zum bestärkenden Lernen für Go auf einem 19×19-Brett. Es unterstützt parallele Selbstpartien in Echtzeit, Partien gegen KI, SGF-Wiedergabe und Spielstärkevergleiche vor und nach dem Training.",
+    "meta2": "02 / Spiel · Interaktive Erzählung",
+    "title2": "Paws of Little White · Die Geschichte einer Straßenkatze",
+    "desc2": "Ein Pixelart-Spiel mit verzweigter Handlung, in dem eine Straßenkatze eine unbekannte Stadt erkundet. Mit mehreren Enden, Speichern und Laden sowie chinesischen und englischen Spracheinstellungen.",
+    "meta3": "03 / KI · Integration",
+    "title3": "QQ-KI-Bot – Einrichtungsanleitung",
+    "desc3": "Dokumentiert die Integration und Bereitstellung von DeepSeek Harness, AstrBot und NapCat, einschließlich Umgebungseinrichtung, Verbindungsprüfung und häufig auftretender Probleme.",
+    "meta4": "04 / LLM · Plugin",
+    "title4": "Cosmogram · Assistent zur Interpretation traditioneller Kultur",
+    "desc4": "Ein strukturiertes Interpretations-Plugin für DeepSeek Harness mit Vorprüfung der Eingaben, Hinweisen auf fehlende Informationen und Ausgabekontrolle zur Erkundung traditioneller Kultur und Unterhaltung.",
+    "viewProject": "Projekt ansehen ↗",
+    "playOnline": "Online spielen ↗",
+    "tutorial": "Anleitung ansehen ↗",
+    "footer": "Persönliche Website",
+    "plugin": "Plugin",
+    "navigation": "Hauptnavigation",
+    "languageLabel": "Sprache wählen",
+    "description": "Jan_Sus persönliche Website über künstliche Intelligenz, Software und Hardware."
+  },
+  "ru": {
+    "navAbout": "Обо мне",
+    "navProjects": "Проекты",
+    "heroLabel": "Личный сайт",
+    "siteTitle": "Личный сайт Jan_Su",
+    "intro": "Привет! Я Jan_Su, студент, изучающий искусственный интеллект. Здесь я рассказываю о своих технических экспериментах, личных проектах и повседневных увлечениях.",
+    "seeProjects": "Мои проекты",
+    "bioHeading": "Кратко обо мне",
+    "bio": "Я изучаю искусственный интеллект и люблю на практике исследовать программное и аппаратное обеспечение: от программирования и создания приложений до архитектуры компьютеров и проектирования микросхем. Мне интересны новые технологии, и я хочу применять свои знания в действительно полезных проектах.",
+    "relationshipHeading": "Отношения",
+    "relationship": "Сейчас я не в отношениях и мечтаю об искренней, чистой любви.",
+    "motto": "Сохранять любопытство, учиться и старательно работать над каждым проектом.",
+    "hobbiesHeading": "Интересы и увлечения",
+    "animeHeading": "Аниме и японская культура",
+    "anime": "Мне нравятся японское аниме и миры его историй. Недавно я начал учить японский язык и хочу найти новых друзей благодаря ему.",
+    "languageHeading": "Языки и чтение",
+    "language": "Я изучаю английский и японский языки, читаю книги о технологиях и расширяю свой кругозор.",
+    "gameHeading": "Игры и творчество",
+    "game": "Мне нравятся игры с открытым миром и большой свободой действий. Я также пробую создавать интерактивные истории и собственные игры.",
+    "explore": "Направления исследований",
+    "aiHeading": "Искусственный интеллект",
+    "ai": "Изучаю модели, данные и интеллектуальные приложения, исследуя возможности ИИ для решения реальных задач.",
+    "softwareHeading": "Разработка ПО",
+    "software": "Воплощаю идеи в полезные программные проекты: проектирую, создаю и совершенствую их.",
+    "hardwareHeading": "Компьютерное оборудование",
+    "hardware": "Изучаю архитектуру компьютеров, Linux и аппаратные системы, чтобы понять принципы вычислений.",
+    "projectsHeading": "Мои проекты",
+    "meta1": "01 / ИИ · Обучение с подкреплением",
+    "title1": "MiniGo Lab · Самоигра в го",
+    "desc1": "Учебный эксперимент по обучению с подкреплением для го на доске 19×19: параллельные партии с самим собой в реальном времени, игра против ИИ, воспроизведение SGF и сравнение силы игры до и после обучения.",
+    "meta2": "02 / Игра · Интерактивный сюжет",
+    "title2": "Paws of Little White · История выживания бездомной кошки",
+    "desc2": "Пиксельная игра с разветвлённым сюжетом, в которой незнакомый город показан глазами бездомной кошки. Есть разные концовки, сохранение и загрузка, китайский и английский языки.",
+    "meta3": "03 / ИИ · Интеграция",
+    "title3": "Руководство по развёртыванию ИИ-бота для QQ",
+    "desc3": "Описание интеграции и развёртывания DeepSeek Harness, AstrBot и NapCat, включая подготовку среды, проверку соединения и распространённые проблемы.",
+    "meta4": "04 / LLM · Плагин",
+    "title4": "Cosmogram · Помощник в изучении традиционной культуры",
+    "desc4": "Плагин структурированной интерпретации для DeepSeek Harness с предварительной проверкой данных, уведомлениями о недостающей информации и проверкой результатов для изучения традиционной культуры и развлечения.",
+    "viewProject": "Посмотреть проект ↗",
+    "playOnline": "Играть онлайн ↗",
+    "tutorial": "Читать руководство ↗",
+    "footer": "Личный сайт",
+    "plugin": "Плагин",
+    "navigation": "Основная навигация",
+    "languageLabel": "Выбрать язык",
+    "description": "Личный сайт Jan_Su об исследованиях в области ИИ, программного и аппаратного обеспечения."
+  }
+};
+  const picker = document.getElementById("language");
+  const nav = document.querySelector("nav");
+  const description = document.querySelector('meta[name="description"]');
+  const valid = lang => Object.prototype.hasOwnProperty.call(translations, lang);
+  const storageKey = "jansu-homepage-language";
+  const url = new URL(location.href);
+  let saved = null;
+  try { saved = localStorage.getItem(storageKey); } catch (_) {}
+  const requested = url.searchParams.get("lang");
+  let initial = valid(requested) ? requested : valid(saved) ? saved : "zh-CN";
+  function applyLanguage(lang, persist = false) {
+    if (!valid(lang)) lang = "zh-CN";
+    const t = translations[lang];
+    document.documentElement.lang = lang;
+    document.title = t.siteTitle;
+    description.setAttribute("content", t.description);
+    nav.setAttribute("aria-label", t.navigation);
+    picker.setAttribute("aria-label", t.languageLabel);
+    picker.setAttribute("title", t.languageLabel);
+    document.querySelectorAll("[data-i18n]").forEach(el => {
+      const key = el.dataset.i18n;
+      if (Object.prototype.hasOwnProperty.call(t,key)) el.textContent = t[key];
+    });
+    picker.value = lang;
+    if (persist) {
+      try { localStorage.setItem(storageKey,lang); } catch (_) {}
+      const target = new URL(location.href);
+      target.searchParams.set("lang",lang);
+      try { history.replaceState(null,"",target.href); } catch (_) {}
+    }
+  }
+  picker.addEventListener("change", () => applyLanguage(picker.value,true));
+  applyLanguage(initial);
+  document.getElementById("year").textContent = new Date().getFullYear();
+})();
+</script>
 </body></html>
