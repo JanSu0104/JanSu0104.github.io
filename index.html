@@ -42,6 +42,7 @@ html:lang(de) .hero-card .subtitle,html:lang(ru) .hero-card .subtitle{letter-spa
  .hero{min-height:calc(100svh - 100px)}
 }
 @media(max-width:360px){.navlinks{gap:2px 11px}.navlinks a{font-size:12px}}
+.featured-project{grid-column:1/-1;border-color:#bfd1df;background:linear-gradient(135deg,#fff,#f0f6fa);min-height:0}.featured-project .tags{margin-top:0}.project-status{font-size:13px;color:#245d4c;font-weight:600;display:flex;align-items:center;gap:7px}.project-status:before{content:"";width:7px;height:7px;background:#33876e;border-radius:50%;flex-shrink:0}
 </style>
 <link rel="stylesheet" href="assets/wallpaper-desktop.css" media="(min-width: 1100px)">
 <link rel="stylesheet" href="assets/wallpaper-tablet.css" media="(min-width: 601px) and (max-width: 1099px), (max-width: 600px) and (orientation: landscape)">
@@ -50,11 +51,12 @@ html:lang(de) .hero-card .subtitle,html:lang(ru) .hero-card .subtitle{letter-spa
 <body><div class="wallpaper" aria-hidden="true"></div>
 <header><nav class="wrap" aria-label="主导航"><a class="brand" href="#top">Jan<span class="dot">_</span>Su<span class="dot">.</span></a><div class="navlinks"><a href="#about" data-i18n="navAbout">关于我</a><a href="#projects" data-i18n="navProjects">项目</a><a href="https://github.com/JanSu0104" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div><label class="language-switch"><span class="sr-only" data-i18n="languageLabel">选择语言</span><select id="language" aria-label="选择语言" title="Language" disabled><option value="" lang="en" selected disabled>Language</option><option value="zh-CN" lang="zh-CN">简体中文</option><option value="ja" lang="ja">日本語</option><option value="en" lang="en">English</option><option value="de" lang="de">Deutsch</option><option value="ru" lang="ru">Русский</option></select></label></nav></header>
 <main id="top" class="wrap">
-<div class="hero"><div class="hero-card"><div class="label" data-i18n="heroLabel">个人主页</div><h1>Jan<span>_</span>Su</h1><p class="subtitle" data-i18n="siteTitle">Jan_Su的个人主页</p><p class="intro" data-i18n="intro">你好，我是 Jan_Su，一名人工智能方向的学生。这里记录我的技术探索、个人项目与日常兴趣。</p><div class="actions"><a class="btn primary" href="#projects"><span data-i18n="seeProjects">查看我的项目</span><span aria-hidden="true">↓</span></a><a class="btn" href="https://github.com/JanSu0104" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div>
+<div class="hero"><div class="hero-card"><div class="label" data-i18n="heroLabel">个人主页</div><h1>Jan<span>_</span>Su</h1><p class="subtitle" data-i18n="siteTitle">Jan_Su的个人主页</p><p class="intro" data-i18n="intro">你好，我是 Jan_Su，一名人工智能方向的学生。这里记录我的 AI 应用、软件开发与个人技术探索。</p><div class="actions"><a class="btn primary" href="#projects"><span data-i18n="seeProjects">查看我的项目</span><span aria-hidden="true">↓</span></a><a class="btn" href="https://github.com/JanSu0104" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div>
 </div>
-<section id="about"><div class="section-head"><span class="num">01 /</span><h2 data-i18n="navAbout">关于我</h2></div><div class="about"><div><h3 data-i18n="bioHeading">个人简介</h3><p data-i18n="bio">我是一名人工智能方向的学生，喜欢动手探索软件与硬件，从编写程序、搭建应用到研究计算机架构和芯片设计。对新技术保持好奇，也希望把学到的知识变成真正有用的项目。</p></div><div class="quote"><h3 data-i18n="relationshipHeading">感情状态</h3><p data-i18n="relationship">目前单身，向往真诚、纯粹的感情。</p><p class="motto" data-i18n="motto">保持好奇，持续学习，认真做好每一个项目。</p></div></div><h3 class="subheading" data-i18n="hobbiesHeading">兴趣爱好</h3><div class="grid hobbies"><article class="card"><div class="icon">ア</div><h3 data-i18n="animeHeading">动漫与日本文化</h3><p data-i18n="anime">喜欢日本动漫与故事里的世界，最近也在学习日语，想用新的语言认识更多朋友。</p></article><article class="card"><div class="icon">EN</div><h3 data-i18n="languageHeading">语言与阅读</h3><p data-i18n="language">学习英语和日语，阅读科技相关书籍，不断拓展自己的视野。</p></article><article class="card"><div class="icon">▶</div><h3 data-i18n="gameHeading">游戏与创作</h3><p data-i18n="game">喜欢自由度高的开放世界游戏，也尝试设计互动叙事和制作自己的游戏作品。</p></article></div></section>
+<section id="about"><div class="section-head"><span class="num">01 /</span><h2 data-i18n="navAbout">关于我</h2></div><div class="about"><div><h3 data-i18n="bioHeading">个人简介</h3><p data-i18n="bio">我是一名人工智能方向的学生，喜欢动手探索软件与硬件。目前重点学习 AI 智能体、量化研究和全栈开发，也关注计算机架构与 Linux。希望把所学知识变成稳定、实用的项目，在实践中不断打磨自己的工程能力。</p></div><div class="quote"><h3 data-i18n="relationshipHeading">感情状态</h3><p data-i18n="relationship">目前单身，向往真诚、纯粹的感情。</p><p class="motto" data-i18n="motto">保持好奇，持续学习，认真做好每一个项目。</p></div></div><h3 class="subheading" data-i18n="hobbiesHeading">兴趣爱好</h3><div class="grid hobbies"><article class="card"><div class="icon">ア</div><h3 data-i18n="animeHeading">动漫与日本文化</h3><p data-i18n="anime">喜欢日本动漫与故事里的世界，最近也在学习日语，想用新的语言认识更多朋友。</p></article><article class="card"><div class="icon">EN</div><h3 data-i18n="languageHeading">语言与阅读</h3><p data-i18n="language">学习英语和日语，阅读科技相关书籍，不断拓展自己的视野。</p></article><article class="card"><div class="icon">▶</div><h3 data-i18n="gameHeading">游戏与创作</h3><p data-i18n="game">喜欢自由度高的开放世界游戏，也尝试设计互动叙事和制作自己的游戏作品。</p></article></div></section>
 <section id="explore"><div class="section-head"><span class="num">02 /</span><h2 data-i18n="explore">探索方向</h2></div><div class="grid"><article class="card"><div class="icon">AI</div><h3 data-i18n="aiHeading">人工智能</h3><p data-i18n="ai">学习模型、数据与智能应用，探索 AI 在实际问题中的可能性。</p></article><article class="card"><div class="icon">&lt;/&gt;</div><h3 data-i18n="softwareHeading">软件开发</h3><p data-i18n="software">从想法出发，尝试设计、构建和完善实用的软件项目。</p></article><article class="card"><div class="icon">CPU</div><h3 data-i18n="hardwareHeading">计算机硬件</h3><p data-i18n="hardware">研究计算机架构、Linux 与硬件系统，理解计算背后的原理。</p></article></div></section>
 <section id="projects"><div class="section-head"><span class="num">03 /</span><h2 data-i18n="projectsHeading">我的项目</h2></div><div class="projects-grid">
+<article class="project featured-project"><div class="project-meta" data-i18n="prismMeta">当前重点项目 / AI · 量化研究</div><h3 data-i18n="prismTitle">棱镜量化 · Prism Quant</h3><p data-i18n="prismDesc">面向美股与非杠杆 ETF 的个人量化研究系统，采用服务端与客户端分离的架构，探索行情数据、策略回测、模拟交易和风险管理，目前正按阶段研发与验证。</p><div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Quantitative Research</span></div><div class="project-status" data-i18n="prismStatus">研发中 · 尚未启用实盘交易</div></article>
 <article class="project"><div class="project-meta" data-i18n="meta1">01 / AI · 强化学习</div><h3 data-i18n="title1">MiniGo Lab · 围棋自我对弈实验室</h3><p data-i18n="desc1">19×19 围棋强化学习教学实验，支持多路实时自我对弈、与 AI 对弈、SGF 棋谱回放及训练前后的棋力对比。</p><div class="tags"><span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">MPS</span></div><div class="project-links"><a href="https://github.com/JanSu0104/MiniGo-Lab" target="_blank" rel="noopener noreferrer" data-i18n="viewProject">查看项目 ↗</a></div></article>
 <article class="project"><div class="project-meta" data-i18n="meta2">02 / 游戏 · 互动叙事</div><h3 data-i18n="title2">小白：流浪猫生存物语</h3><p data-i18n="desc2">像素风分支叙事游戏，从一只流浪猫的视角探索陌生城市。支持多种结局、存读档及中英文设置。</p><div class="tags"><span class="tag">Godot 4.4</span><span class="tag">GDScript</span><span class="tag">Web</span></div><div class="project-links"><a href="https://github.com/JanSu0104/-Paws_of_Little_White" target="_blank" rel="noopener noreferrer" data-i18n="viewProject">查看项目 ↗</a><a href="https://jansu0104-paws-of-little-white.ms.show" target="_blank" rel="noopener noreferrer" data-i18n="playOnline">在线试玩 ↗</a></div></article>
 <article class="project"><div class="project-meta" data-i18n="meta3">03 / AI · 系统集成</div><h3 data-i18n="title3">QQ AI 机器人部署教程</h3><p data-i18n="desc3">记录 DeepSeek Harness、AstrBot 与 NapCat 的集成部署过程，包含环境准备、连接验证与常见问题整理。</p><div class="tags"><span class="tag">DeepSeek Harness</span><span class="tag">AstrBot</span><span class="tag">NapCat</span></div><div class="project-links"><a href="https://github.com/JanSu0104/deepseek-harness_AstrBot_NapCat_QQ-agent" target="_blank" rel="noopener noreferrer" data-i18n="tutorial">查看教程 ↗</a></div></article>
@@ -71,10 +73,10 @@ html:lang(de) .hero-card .subtitle,html:lang(ru) .hero-card .subtitle{letter-spa
     "navProjects": "项目",
     "heroLabel": "个人主页",
     "siteTitle": "Jan_Su的个人主页",
-    "intro": "你好，我是 Jan_Su，一名人工智能方向的学生。这里记录我的技术探索、个人项目与日常兴趣。",
+    "intro": "你好，我是 Jan_Su，一名人工智能方向的学生。这里记录我的 AI 应用、软件开发与个人技术探索。",
     "seeProjects": "查看我的项目",
     "bioHeading": "个人简介",
-    "bio": "我是一名人工智能方向的学生，喜欢动手探索软件与硬件，从编写程序、搭建应用到研究计算机架构和芯片设计。对新技术保持好奇，也希望把学到的知识变成真正有用的项目。",
+    "bio": "我是一名人工智能方向的学生，喜欢动手探索软件与硬件。目前重点学习 AI 智能体、量化研究和全栈开发，也关注计算机架构与 Linux。希望把所学知识变成稳定、实用的项目，在实践中不断打磨自己的工程能力。",
     "relationshipHeading": "感情状态",
     "relationship": "目前单身，向往真诚、纯粹的感情。",
     "motto": "保持好奇，持续学习，认真做好每一个项目。",
@@ -112,17 +114,21 @@ html:lang(de) .hero-card .subtitle,html:lang(ru) .hero-card .subtitle{letter-spa
     "plugin": "插件",
     "navigation": "主导航",
     "languageLabel": "选择语言",
-    "description": "Jan_Su 的个人主页，记录人工智能、软件与硬件探索。"
+    "description": "Jan_Su 的个人主页，记录人工智能、软件与硬件探索。",
+    "prismMeta": "当前重点项目 / AI · 量化研究",
+    "prismTitle": "棱镜量化 · Prism Quant",
+    "prismDesc": "面向美股与非杠杆 ETF 的个人量化研究系统，采用服务端与客户端分离的架构，探索行情数据、策略回测、模拟交易和风险管理，目前正按阶段研发与验证。",
+    "prismStatus": "研发中 · 尚未启用实盘交易"
   },
   "ja": {
     "navAbout": "私について",
     "navProjects": "プロジェクト",
     "heroLabel": "個人ホームページ",
     "siteTitle": "Jan_Su の個人ホームページ",
-    "intro": "こんにちは、Jan_Suです。人工知能を学ぶ学生です。このサイトでは、技術への探求、個人プロジェクト、日々の趣味を紹介します。",
+    "intro": "こんにちは、Jan_Suです。人工知能を学ぶ学生です。ここでは AI アプリケーション、ソフトウェア開発、個人の技術探求を紹介します。",
     "seeProjects": "プロジェクトを見る",
     "bioHeading": "自己紹介",
-    "bio": "人工知能を学んでおり、ソフトウェアやハードウェアを自分の手で探求することが好きです。プログラミングやアプリ開発から、コンピュータアーキテクチャやチップ設計まで幅広く関心があります。新しい技術への好奇心を大切にし、学んだ知識を実用的なプロジェクトに生かしたいです。",
+    "bio": "人工知能を学び、ソフトウェアとハードウェアの実践的な探求を楽しんでいます。現在は AI エージェント、クオンツ研究、フルスタック開発を中心に学び、コンピュータアーキテクチャや Linux にも関心があります。学んだ知識を実用的なプロジェクトに生かし、実践を通じて開発力を高めたいです。",
     "relationshipHeading": "恋愛について",
     "relationship": "現在、恋人はいません。誠実で純粋な恋愛に憧れています。",
     "motto": "好奇心を持ち続け、学び続け、一つひとつのプロジェクトに真摯に取り組む。",
@@ -160,17 +166,21 @@ html:lang(de) .hero-card .subtitle,html:lang(ru) .hero-card .subtitle{letter-spa
     "plugin": "プラグイン",
     "navigation": "メインナビゲーション",
     "languageLabel": "言語を選択",
-    "description": "Jan_Su の個人ホームページ。人工知能、ソフトウェア、ハードウェアの探求を記録します。"
+    "description": "Jan_Su の個人ホームページ。人工知能、ソフトウェア、ハードウェアの探求を記録します。",
+    "prismMeta": "注力プロジェクト / AI · クオンツ研究",
+    "prismTitle": "Prism Quant · 棱镜量化",
+    "prismDesc": "米国株とレバレッジなしの ETF を対象とした個人のクオンツ研究システム。サーバーとクライアントを分離し、市場データ、戦略のバックテスト、模擬取引、リスク管理を段階的に開発・検証しています。",
+    "prismStatus": "開発中 · 実取引は未有効化"
   },
   "en": {
     "navAbout": "About me",
     "navProjects": "Projects",
     "heroLabel": "Personal homepage",
     "siteTitle": "Jan_Su’s Personal Homepage",
-    "intro": "Hi, I’m Jan_Su, a student studying artificial intelligence. This is where I share my technical explorations, personal projects, and everyday interests.",
+    "intro": "Hi, I’m Jan_Su, a student of artificial intelligence. Here I share my AI applications, software projects, and personal technical explorations.",
     "seeProjects": "View my projects",
     "bioHeading": "Introduction",
-    "bio": "I study artificial intelligence and enjoy hands-on exploration of software and hardware, from programming and building applications to computer architecture and chip design. I’m curious about new technology and hope to turn what I learn into genuinely useful projects.",
+    "bio": "I study artificial intelligence and enjoy hands-on exploration of software and hardware. I’m currently focusing on AI agents, quantitative research, and full-stack development, alongside computer architecture and Linux. I aim to turn what I learn into reliable, practical projects and improve my engineering skills through practice.",
     "relationshipHeading": "Relationship status",
     "relationship": "Currently single; I value sincere, genuine love.",
     "motto": "Stay curious, keep learning, and give every project my best.",
@@ -208,17 +218,21 @@ html:lang(de) .hero-card .subtitle,html:lang(ru) .hero-card .subtitle{letter-spa
     "plugin": "Plugin",
     "navigation": "Main navigation",
     "languageLabel": "Choose language",
-    "description": "Jan_Su’s personal homepage, documenting explorations in AI, software, and hardware."
+    "description": "Jan_Su’s personal homepage, documenting explorations in AI, software, and hardware.",
+    "prismMeta": "Featured project / AI · Quantitative research",
+    "prismTitle": "Prism Quant",
+    "prismDesc": "A personal quantitative research system for U.S. stocks and unleveraged ETFs, designed with separate server and client components. Market data, strategy backtesting, paper trading, and risk management are being developed and validated in stages.",
+    "prismStatus": "In development · Live trading not enabled"
   },
   "de": {
     "navAbout": "Über mich",
     "navProjects": "Projekte",
     "heroLabel": "Persönliche Website",
     "siteTitle": "Jan_Su – Persönliche Website",
-    "intro": "Hallo, ich bin Jan_Su und studiere künstliche Intelligenz. Hier teile ich meine technischen Entdeckungen, persönlichen Projekte und Interessen.",
+    "intro": "Hallo, ich bin Jan_Su und studiere künstliche Intelligenz. Hier stelle ich meine KI-Anwendungen, Softwareprojekte und technischen Entdeckungen vor.",
     "seeProjects": "Meine Projekte ansehen",
     "bioHeading": "Kurzprofil",
-    "bio": "Ich studiere künstliche Intelligenz und erkunde Software und Hardware gern praktisch – von Programmierung und Anwendungsentwicklung bis hin zu Rechnerarchitektur und Chipdesign. Ich bin neugierig auf neue Technologien und möchte mein Wissen in wirklich nützliche Projekte umsetzen.",
+    "bio": "Ich studiere künstliche Intelligenz und erkunde Software und Hardware gern praktisch. Zurzeit konzentriere ich mich auf KI-Agenten, quantitative Forschung und Full-Stack-Entwicklung und interessiere mich auch für Rechnerarchitektur und Linux. Ich möchte mein Wissen in zuverlässige, praktische Projekte umsetzen und meine technischen Fähigkeiten durch die Praxis erweitern.",
     "relationshipHeading": "Beziehungsstatus",
     "relationship": "Derzeit Single; ich sehne mich nach einer ehrlichen, aufrichtigen Beziehung.",
     "motto": "Neugierig bleiben, weiterlernen und jedes Projekt sorgfältig umsetzen.",
@@ -256,17 +270,21 @@ html:lang(de) .hero-card .subtitle,html:lang(ru) .hero-card .subtitle{letter-spa
     "plugin": "Plugin",
     "navigation": "Hauptnavigation",
     "languageLabel": "Sprache wählen",
-    "description": "Jan_Sus persönliche Website über künstliche Intelligenz, Software und Hardware."
+    "description": "Jan_Sus persönliche Website über künstliche Intelligenz, Software und Hardware.",
+    "prismMeta": "Schwerpunktprojekt / KI · Quantitative Forschung",
+    "prismTitle": "Prism Quant",
+    "prismDesc": "Ein persönliches quantitatives Forschungssystem für US-Aktien und ungehebelte ETFs mit getrennten Server- und Client-Komponenten. Marktdaten, Strategie-Backtests, simuliertes Trading und Risikomanagement werden schrittweise entwickelt und validiert.",
+    "prismStatus": "In Entwicklung · Kein Live-Handel aktiviert"
   },
   "ru": {
     "navAbout": "Обо мне",
     "navProjects": "Проекты",
     "heroLabel": "Личный сайт",
     "siteTitle": "Личный сайт Jan_Su",
-    "intro": "Привет! Я Jan_Su, студент, изучающий искусственный интеллект. Здесь я рассказываю о своих технических экспериментах, личных проектах и повседневных увлечениях.",
+    "intro": "Привет! Я Jan_Su, студент, изучающий искусственный интеллект. Здесь я делюсь своими ИИ-приложениями, программными проектами и техническими экспериментами.",
     "seeProjects": "Мои проекты",
     "bioHeading": "Кратко обо мне",
-    "bio": "Я изучаю искусственный интеллект и люблю на практике исследовать программное и аппаратное обеспечение: от программирования и создания приложений до архитектуры компьютеров и проектирования микросхем. Мне интересны новые технологии, и я хочу применять свои знания в действительно полезных проектах.",
+    "bio": "Я изучаю искусственный интеллект и люблю на практике исследовать программное и аппаратное обеспечение. Сейчас я уделяю особое внимание ИИ-агентам, количественным исследованиям и full-stack-разработке, а также интересуюсь архитектурой компьютеров и Linux. Хочу применять знания в надёжных и полезных проектах и развивать инженерные навыки на практике.",
     "relationshipHeading": "Отношения",
     "relationship": "Сейчас я не в отношениях и мечтаю об искренней, чистой любви.",
     "motto": "Сохранять любопытство, учиться и старательно работать над каждым проектом.",
@@ -304,7 +322,11 @@ html:lang(de) .hero-card .subtitle,html:lang(ru) .hero-card .subtitle{letter-spa
     "plugin": "Плагин",
     "navigation": "Основная навигация",
     "languageLabel": "Выбрать язык",
-    "description": "Личный сайт Jan_Su об исследованиях в области ИИ, программного и аппаратного обеспечения."
+    "description": "Личный сайт Jan_Su об исследованиях в области ИИ, программного и аппаратного обеспечения.",
+    "prismMeta": "Основной проект / ИИ · Количественные исследования",
+    "prismTitle": "Prism Quant",
+    "prismDesc": "Персональная система количественных исследований для американских акций и ETF без кредитного плеча с отдельными серверной и клиентской частями. Рыночные данные, тестирование стратегий, симуляция торговли и управление рисками разрабатываются и проверяются поэтапно.",
+    "prismStatus": "В разработке · Реальная торговля не включена"
   }
 };
   const picker = document.getElementById("language");
